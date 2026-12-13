@@ -18,6 +18,8 @@ It's just a fake hacking portal
 It forces you to do math forever restarting and stuting down wont stop it.
 you can close it by typing "please" in the answer bar
 
+## How To Use
+
 ### How to use thing and math:
 download the file and unzip it, and take away the brackets then open it it will probably say something
 like "Thing.app couldn't be opened" if so go to system settings, click privacy & security 
