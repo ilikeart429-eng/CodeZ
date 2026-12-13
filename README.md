@@ -1,6 +1,9 @@
 # MacBook Only scripts
 ## WARNING! Use at your own risk
 
+## Bread:
+it opens a popup that says bread if you close it adds more and to run it download the file and open terminal with bash ~/Downloads/bread.command to close it hold option while clicking yes
+
 ### On Games:
 it puts your volume to max and says on games, you can't turn it down.
 On Games terminal needs to be pasted into terminal and then it adds itself to 
