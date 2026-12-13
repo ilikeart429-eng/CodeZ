@@ -2,7 +2,7 @@
 ## WARNING! Use at your own risk
 
 ## Bread:
-it opens a popup that says bread if you close it adds more and to run it download the file and open terminal with bash ~/Downloads/bread.command to close it hold option while clicking yes
+it opens a popup that says bread if you close it adds more. To run it download the file and open terminal then: bash ~/Downloads/bread.command to close it hold option while clicking yes
 
 ### On Games:
 it puts your volume to max and says on games, you can't turn it down.
