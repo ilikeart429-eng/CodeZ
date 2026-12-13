@@ -24,6 +24,6 @@ like "Thing.app couldn't be opened" if so go to system settings, click privacy &
 then scroll to the bottom and there should be a notification like "Thing.app couldn't be 
 opened" if it says that click open anyway and it should work!
 
-### For the bookmarklets:
+### How to use the bookmarklets:
 copy the code open bookmarks, click add current tab. 
 hover over it and click the three dots then edit, in the url paste the code. (you can give it a new name)
