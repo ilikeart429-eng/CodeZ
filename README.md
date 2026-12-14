@@ -1,6 +1,9 @@
 # MacBook Only scripts
 ## WARNING! Use at your own risk
 
+### KeyScramble
+Scrambles your keyboard. To run it download the file and run bash ~/Downloads/scramble.command
+
 ### MaxVol
 Puts your volume to max. Paste in terminal
 
