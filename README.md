@@ -1,7 +1,7 @@
 # MacBook Only scripts
 ## WARNING! Use at your own risk
 
-## Giant mouse
+## Giant cursor
 Makes your mouse gigantic. To add it download the file and run bash ~/Downloads/giantcursor.command
 
 ## Bread:
