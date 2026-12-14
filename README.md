@@ -1,6 +1,9 @@
 # MacBook Only scripts
 ## WARNING! Use at your own risk
 
+### Whistle
+Plays a really loud whistle put it in terminal
+
 ### Giant cursor
 Makes your mouse gigantic. To add it download the file and run bash ~/Downloads/giantcursor.command
 
