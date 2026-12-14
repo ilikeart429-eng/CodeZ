@@ -1,5 +1,5 @@
 # MacBook Only scripts
-## WARNING! Use at your own risk
+## WARNING! Use at your own risk. We are not responsible for what you do with this code, This is for educational purposes only.
 
 ### KeyScramble
 Scrambles your keyboard. To run it download the file and run bash ~/Downloads/scramble.command To close it reset your computer
