@@ -1,6 +1,9 @@
 # MacBook Only scripts
 ## WARNING! Use at your own risk
 
+### MaxVol
+Puts your volume to max. Paste in terminal
+
 ### Whistle
 Plays a really loud whistle put it in terminal
 
