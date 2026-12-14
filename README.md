@@ -2,6 +2,7 @@
 ## WARNING! Use at your own risk
 
 ## Giant mouse
+Makes your mouse gigantic. To add it download the file and run bash ~/Downloads/giantcursor.command
 
 ## Bread:
 it opens a popup that says bread if you close it adds more. To run it download the file and open terminal then: bash ~/Downloads/bread.command to close it hold option while clicking yes
